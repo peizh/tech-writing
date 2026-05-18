@@ -1,6 +1,6 @@
 ---
 name: tech-writing
-description: Draft, rewrite, review, and structure technical content so it is clear, concise, reader-first, accessible, and action-oriented. Use when Codex needs to write or improve documentation, README files, design docs, API docs, tutorials, onboarding guides, release notes, specs, comments, CLI help, or support content.
+description: Draft, rewrite, review, and structure technical content so it is clear, concise, reader-first, accessible, evidence-backed, and action-oriented. Use when Codex needs to write or improve documentation, README files, design docs, API docs, tutorials, onboarding guides, release notes, specs, comments, CLI help, support content, or Chinese technical prose that needs evidence-first reasoning, less filler, and fewer buzzwords.
 license: MIT
 ---
 
@@ -9,6 +9,8 @@ license: MIT
 ## Overview
 
 Apply practical technical writing principles with one goal: help the target reader understand something quickly and take the right action. Prefer simple wording, explicit structure, consistent terminology, accessible presentation, and concrete examples.
+
+For Chinese technical prose that needs evidence-first reasoning, less filler, or buzzword cleanup, load `references/chinese-technical-prose.md`.
 
 ## Workflow
 
@@ -29,6 +31,7 @@ Apply practical technical writing principles with one goal: help the target read
 - Use precise verbs and concrete nouns.
 - Keep pronouns unambiguous. Repeat the noun if needed.
 - Use one term for one concept throughout.
+- For strong claims, show the evidence, observation, metric, trace, example, or constraint that supports the conclusion.
 
 4. Organize for scanning.
 - Start sections and paragraphs with the main point.
@@ -62,6 +65,7 @@ Apply practical technical writing principles with one goal: help the target read
 - Check that each paragraph has one clear job.
 - Verify terms, commands, filenames, flags, and examples.
 - Cut any sentence that does not help the reader decide or act.
+- In Chinese technical prose, delete narrator-style transition sentences that only announce the writing flow.
 
 ## Default Output Pattern
 
@@ -83,6 +87,7 @@ For new documents, prefer this order:
 - Replace long lead-ins with the point.
 - Replace passive constructions when the actor matters.
 - Define acronyms on first use unless the audience clearly already knows them.
+- Replace unsupported Chinese buzzwords or empty evaluative words with specific actors, actions, constraints, data, or effects.
 
 ## Review Checklist
 
@@ -92,6 +97,8 @@ For new documents, prefer this order:
 - Are commands, paths, and identifiers exact?
 - Does each example earn its length?
 - Are prerequisites and constraints explicit?
+- Are strong claims backed by evidence or clearly marked as assumptions?
+- For Chinese prose, are buzzwords, empty evaluations, and narrator-style transition sentences removed?
 - If there is an error state, does the text explain recovery?
 - Would this still work for a reader using assistive technology?
 
@@ -110,3 +117,7 @@ For new documents, prefer this order:
 - Do not add marketing tone unless the user asks.
 - Do not invent facts, APIs, constraints, or examples.
 - If information is missing, make the gap explicit or ask one focused question.
+
+## References
+
+- `references/chinese-technical-prose.md`: use for Chinese technical prose that needs evidence-first reasoning, narrator-style filler removal, and buzzword or empty-word cleanup.

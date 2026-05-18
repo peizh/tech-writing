@@ -88,11 +88,13 @@ The skill is most useful when:
 ```text
 .
 ├── SKILL.md
+├── references/
+│   └── chinese-technical-prose.md
 └── agents/
     └── openai.yaml
 ```
 
-`SKILL.md` contains the workflow, review checklist, rewrite heuristics, response modes, and style guardrails. `agents/openai.yaml` provides optional OpenAI/Codex UI metadata.
+`SKILL.md` contains the core workflow, review checklist, rewrite heuristics, response modes, and style guardrails. `references/chinese-technical-prose.md` adds focused guidance for Chinese evidence-first prose, narrator-style filler removal, and buzzword cleanup. `agents/openai.yaml` provides optional OpenAI/Codex UI metadata.
 
 ## Notes
 
